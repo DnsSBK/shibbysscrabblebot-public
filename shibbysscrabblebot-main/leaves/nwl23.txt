@@ -1,0 +1,84 @@
+# scrabble-bot leave model
+single A 1.192
+single B -1.852
+single C 0.800
+single D 0.307
+single E 1.753
+single F -2.284
+single G -2.835
+single H 1.692
+single I -1.315
+single J -2.997
+single K -0.465
+single L -0.202
+single M 0.783
+single N 0.551
+single O -2.199
+single P 0.280
+single Q -4.760
+single R 1.396
+single S 8.060
+single T 0.433
+single U -4.839
+single V -5.442
+single W -3.721
+single X 2.885
+single Y -0.415
+single Z 4.178
+single ? 25.700
+extra A -6.376
+extra B -6.426
+extra C -4.696
+extra D -3.992
+extra E -3.320
+extra F -6.430
+extra G -7.070
+extra H -4.865
+extra I -7.408
+extra J -4.500
+extra K -4.500
+extra L -5.807
+extra M -4.307
+extra N -5.595
+extra O -4.961
+extra P -6.568
+extra Q -4.500
+extra R -6.188
+extra S -0.370
+extra T -5.864
+extra U -9.566
+extra V -7.312
+extra W -6.731
+extra X -4.500
+extra Y -4.260
+extra Z -4.500
+extra ? 15.449
+balance 0 0 0.000
+balance 0 1 -0.217
+balance 0 2 -1.791
+balance 0 3 -5.162
+balance 0 4 -9.414
+balance 0 5 -14.759
+balance 0 6 -17.350
+balance 1 0 -0.796
+balance 1 1 -0.407
+balance 1 2 -1.073
+balance 1 3 -2.956
+balance 1 4 -4.646
+balance 1 5 -8.717
+balance 2 0 -1.424
+balance 2 1 -1.654
+balance 2 2 -0.280
+balance 2 3 -1.015
+balance 2 4 -0.910
+balance 3 0 -4.778
+balance 3 1 -3.768
+balance 3 2 -1.625
+balance 3 3 1.428
+balance 4 0 -9.445
+balance 4 1 -7.278
+balance 4 2 -3.223
+balance 5 0 -11.768
+balance 5 1 -9.304
+balance 6 0 -15.000
+qnou -5.255

@@ -1,0 +1,2 @@
+# scrabble-bot win model: P = 1/(1+exp(-(spread+c)/(s0+s1*sqrt(bag))))
+winprob -16.5024 12.9396 4.2144
